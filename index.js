@@ -14,10 +14,3 @@ function save(){
     count = 0    
     countEl.innerHTML = 0 
 }
-
-
-
-let name = "Sri"
-let greeting = "Hi, my name is "
-let myGreeting = greeting + name
-console.log(myGreeting)
